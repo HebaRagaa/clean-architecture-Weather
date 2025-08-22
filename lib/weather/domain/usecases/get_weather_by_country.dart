@@ -6,12 +6,12 @@
  import 'package:weather/weather/domain/entities/weather.dart';
 import 'package:weather/weather/domain/repository/weather_repository.dart';
 
-class GetWeatherByCountry {
+class GetWeatherByCountryName {
   //اي ابستراكت كلاس مينفعش اخد منه اوبجيكت فبس هعمله ريفرنس
  final WeatherRepository repository ;
 
  //وهاجي هنا هعمل الكونستراكتور بتاعي اللي هستقبل فيه الريبوزتري ده
- GetWeatherByCountry(this.repository) ;
+ GetWeatherByCountryName(this.repository) ;
 
  //ودلوقتي هعمل ميثود بتنادي ع الميثود اللي موجوده ف الريبوزتري اللي هى جيت ويزر باي كنتري وده باستخدام اليوز كيس اللي لسه عاملها
  //هسميها اكسكيوت اللي هى اعمل الامر الفلاني وجواها هعمل استرنج هستقبل فيه السيتي نيم و ريترن للانتيتز اللي عملتها
