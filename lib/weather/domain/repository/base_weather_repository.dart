@@ -7,7 +7,7 @@
  //وابستراكت كلاس يعني هعمل جواه ابستراكت ميثود فقط لا غير مش هكتب جوه الميثود دي اي امبلمنتيشن
  import 'package:weather/weather/domain/entities/weather.dart';
 
-abstract class WeatherRepository {
+abstract class BaseWeatherRepository {
   //دلوقتي هعمل ابستراكت ميثود والافضل احدد الريتيرن بتاعها اللي هو هيكون الويزر اللي جاي من الانتيتي وهتكون فيوتشر عشان هستنى الداتا
  Future<Weather>getWeatherByCityName(String cityName) ;
 

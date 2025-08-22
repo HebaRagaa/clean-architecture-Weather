@@ -4,11 +4,11 @@
  //والوز كيس هي البريدج اللي من خلاله البرزينتشن بيتواصل مع الدومين
  //يبقى اليوظزر كيس هو اللي بستعمله ف البرزنتيشن لاير عشان ابدء اجيب الداتا واعمل امر معين
  import 'package:weather/weather/domain/entities/weather.dart';
-import 'package:weather/weather/domain/repository/weather_repository.dart';
+import 'package:weather/weather/domain/repository/base_weather_repository.dart';
 
 class GetWeatherByCountryName {
   //اي ابستراكت كلاس مينفعش اخد منه اوبجيكت فبس هعمله ريفرنس
- final WeatherRepository repository ;
+ final BaseWeatherRepository repository ;
 
  //وهاجي هنا هعمل الكونستراكتور بتاعي اللي هستقبل فيه الريبوزتري ده
  GetWeatherByCountryName(this.repository) ;
