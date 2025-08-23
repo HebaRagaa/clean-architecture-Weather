@@ -17,7 +17,7 @@ class WeatherModel extends Weather {
   factory WeatherModel.fromJson(Map<String, dynamic> json) => WeatherModel
       (
          json['id'] ,
-          json['cityName'],
+         json['name'],                    // اسم المدينة
           //هنلاقي المين مش دايركت دا جوا الويزر اللي بيحتوي ع ليست وجواها مجموعه من الاوبجيكت وهى ف اول اوبجيكت فهنقول زيرو
           json['weather'][0]['main'],
           json['weather'][0]['description'],

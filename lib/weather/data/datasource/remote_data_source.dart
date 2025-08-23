@@ -27,7 +27,7 @@ abstract class BaseRemoteDataSource {
         '${AppConstance.baseUrl}/weather?q=$countryName&appid=${AppConstance.appKey}');
     print(responce);
     //وهنا هبعت الجيسون بتاعي وهنا هنعمل ديكود للداتا اللي رجعالي اللي هى الريسبونس دوت الداتا عشان شغالين مع دايو
-    return WeatherModel.fromJson(json.decode(responce.data));
+    return WeatherModel.fromJson(responce.data);
    } catch (e) {
     print(e);
     return null;

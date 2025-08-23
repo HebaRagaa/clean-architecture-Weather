@@ -1,6 +1,20 @@
 import 'package:flutter/material.dart';
+import 'package:weather/weather/data/datasource/remote_data_source.dart';
+import 'package:weather/weather/data/repository/weather_repositry.dart';
+import 'package:weather/weather/domain/entities/weather.dart';
+import 'package:weather/weather/domain/repository/base_weather_repository.dart';
+import 'package:weather/weather/domain/usecases/get_weather_by_country.dart';
 
-void main() {
+//هنعمل ايه سنك عشان كل البروسيس هنحطها هنا وهنستعمل اليوز كيس اللي بتربط بين الدو والبريزنت
+void main() async {
+  BaseRemoteDataSource baseRemoteDataSource = RemoteDataSource() ;
+ BaseWeatherRepository baseWeatherRepository =
+             WeatherRepository(baseRemoteDataSource);
+  //هنا ويدجت اليوز كيس محتاجه مني البيز ويزر ريبوزتري اللي ف الدومين لاير
+ Weather weather =await GetWeatherByCountryName(baseWeatherRepository).execute('Cairo,EG');
+ print(weather);
+  //ممكن نستعمل اي واحده منهم واللي فوق فيها الاكسكيوت اللي هى الميثود اللي عملناها
+  //GetWeatherByCountryName getWeatherByCountryName ;
   runApp(const MyApp());
 }
 
